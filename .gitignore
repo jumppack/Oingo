@@ -1,0 +1,67 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+
+# ── Build outputs ──────────────────────────────────────────────
+dist/
+*.js.map
+
+# ── CDK ────────────────────────────────────────────────────────
+infra/dist/
+infra/cdk.out/
+cdk.out/
+cdk.context.json
+
+# ── Backend ────────────────────────────────────────────────────
+backend/dist/
+
+# ── Frontend ───────────────────────────────────────────────────
+frontend/dist/
+
+# ── Environment / Secrets — NEVER commit these ─────────────────
+.env
+.env.local
+.env.*.local
+*.env
+frontend/.env
+backend/.env
+infra/.env
+
+# ── Package manager lock files (keep lock files, ignore cache) ──
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+
+# ── Logs ───────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── OS ─────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ── IDE ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ── Test / Coverage ────────────────────────────────────────────
+coverage/
+.nyc_output/
+*.lcov
+
+# ── Misc ───────────────────────────────────────────────────────
+*.tgz
+*.zip
+.turbo/
